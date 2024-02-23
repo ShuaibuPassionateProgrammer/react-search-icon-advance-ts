@@ -10,7 +10,11 @@ const HiddenSearchIcon = () => {
             className="container"
             style={{ backgroundColor: bgColor }}
             onClick={handleClick}>
-            <h1>The Hidden Search Icon Components</h1>
+            {showInput ? (
+                <input type="text" placeholder="Search..." />
+            ) : (
+                <FaSearch onClick={() => setShowInput(true)} />
+            )}
         </section>
     );
 };
