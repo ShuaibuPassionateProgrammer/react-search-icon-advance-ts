@@ -5,6 +5,10 @@ const HiddenSearchIcon = () => {
     const [showInput, setShowInput] = useState(false);
     const [bgColor, setBgColor] = useState("white");
 
+    const handleClick = (e) => {
+        e.preventDefault();
+    };
+
     return (
         <section
             className="container"
