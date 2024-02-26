@@ -6,7 +6,11 @@ const HiddenSearchIcon = () => {
     const [bgColor, setBgColor] = useState("white");
 
     const handleClick = (e) => {
-        e.preventDefault();
+        setBgColor("#1a1a1a");
+        if (e.target.className === "container") {
+            setShowInput(false);
+            setBgColor("#fff");
+        }
     };
 
     return (
