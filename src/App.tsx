@@ -1,10 +1,10 @@
 import React, { useState } from "react";
-
+import HiddenSearchIcon from "./components/HiddenSearchIcon";
 
 const App = () => {
   return (
     <>
-      <h1>React Search Icon Advance using TypeScript</h1>
+      <HiddenSearchIcon />
     </>
   );
 };

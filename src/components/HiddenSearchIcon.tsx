@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { FaSearch } from "react-icons/fa";
+import "./style.css";
 
 const HiddenSearchIcon = () => {
     const [showInput, setShowInput] = useState(false);
